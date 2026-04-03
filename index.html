@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>School Management Admin</h1>
+        
+        <div class="form-group">
+            <h2>Add New Student</h2>
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="text" id="roll" placeholder="Roll Number">
+            <input type="text" id="grade" placeholder="Grade (e.g. 10th)">
+            <button onclick="addStudent()">Enroll Student</button>
+        </div>
+
+        <h2>Student Records</h2>
+        <div class="table-container">
+            <table id="studentTable">
+                
+        
+                <thead>
+       <tr>
+        <th>Name</th>
+        <th>Roll No</th>
+        <th>Grade</th>
+        <th>Attendance</th> <th>Actions</th>
+    </tr>
+</thead>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="dashboard-stats">
+    <div class="stat-card">
+        <h3>Total Attendance</h3>
+        <p id="attendancePercent">0%</p>
+    </div>
+    <div class="chart-container">
+        <canvas id="attendanceChart"></canvas>
+    </div>
+</div>
+<tbody id="studentList"></tbody>
+                <tbody id="studentList">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
